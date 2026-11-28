@@ -1,0 +1,6 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+"""Version information for `langchain-runloop`."""
+
+# Keep the `x-release-please-version` annotation — release-please uses it to
+# bump `__version__` in sync with `pyproject.toml` on every release PR.
+__version__ = "0.0.5"  # x-release-please-version

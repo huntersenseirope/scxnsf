@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+[agent]
+name = "deepagents-deploy-content-writer"
+model = "openai:gpt-4.1"
+
+[auth]
+provider = "supabase"

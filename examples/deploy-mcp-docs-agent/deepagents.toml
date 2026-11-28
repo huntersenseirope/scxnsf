@@ -1,0 +1,4 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+[agent]
+name = "deploy-mcp-docs-agent"
+model = "anthropic:claude-sonnet-4-5"
